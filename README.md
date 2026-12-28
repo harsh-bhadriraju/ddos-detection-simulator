@@ -91,6 +91,7 @@ ALARM: seconds from the start of the attack to the first total-traffic alarm.
 
 - Simulated traffic is simpler than real traffic
 - The detectors were tuned on these scenarios, so real results will be worse
+- If real traffic permanently rises above the alarm level, the alarm never ends, because the normal level is frozen during an alarm
 - The total-traffic alarm shows that a flood is happening, but not who is responsible
 - With a low `--factor`, a crowd of real visitors also raises the alarm. At 1.5, the crowd scenario gives 59 seconds of false alarms
 
@@ -104,6 +105,10 @@ ALARM: seconds from the start of the attack to the first total-traffic alarm.
 ```
 python -m unittest discover tests
 ```
+
+## Interview preparation
+
+A beginner-friendly explanation of the code is in [INTERVIEW_PREPARATION.md](INTERVIEW_PREPARATION.md).
 
 ## Ethical and legal notice
 
